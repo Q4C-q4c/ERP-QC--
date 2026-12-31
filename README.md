@@ -10,7 +10,9 @@
 ![Tests](https://img.shields.io/badge/tests-68%20passed-16A34A)
 ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20Windows%2010%2F11-475569)
 
-![工作台](docs/screenshots/02-dashboard.png)
+工作台(首页)：
+<img width="1440" height="950" alt="工作台" src="https://github.com/user-attachments/assets/b2cd51db-4b79-4bbf-8f5a-03fa61515e88" />
+
 
 ## 目录
 
