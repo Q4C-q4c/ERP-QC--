@@ -9,6 +9,15 @@
 ![Dexie](https://img.shields.io/badge/Dexie-4.0%20%2F%20IndexedDB-0EA5E9)
 ![Tests](https://img.shields.io/badge/tests-68%20passed-16A34A)
 ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20Windows%2010%2F11-475569)
+[![CI](https://github.com/Q4C-q4c/ERP-QC--/actions/workflows/ci.yml/badge.svg)](https://github.com/Q4C-q4c/ERP-QC--/actions/workflows/ci.yml)
+[![在线体验](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-GitHub%20Pages-2563EB?logo=githubpages&logoColor=white)](https://q4c-q4c.github.io/ERP-QC--/)
+[![下载便携版](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E4%BE%BF%E6%90%BA%E7%89%88-Windows%20x64%20%C2%B7%2033MB-16A34A?logo=windows&logoColor=white)](https://github.com/Q4C-q4c/ERP-QC--/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> **不想装环境？**
+> - 想直接看效果：[在线体验（GitHub Pages）](https://q4c-q4c.github.io/ERP-QC--/) —— 纯前端，数据只存在你自己的浏览器里；
+> - 想离线使用：[下载 Windows 便携版 zip](https://github.com/Q4C-q4c/ERP-QC--/releases/latest) —— 约 33 MB，内置 Node 运行时，解压后双击 `创建桌面图标.vbs` 即可用，无需安装任何软件；
+> - 想二次开发：按下方[快速开始](#快速开始)克隆源码运行。
 
 工作台(首页)：
 <img width="1440" height="950" alt="工作台" src="https://github.com/user-attachments/assets/b2cd51db-4b79-4bbf-8f5a-03fa61515e88" />
@@ -95,7 +104,7 @@
 | 日期处理 | dayjs 1.11 | — |
 | 测试 | Vitest 2.1 + fake-indexeddb 6 | 纯函数单测 + 真实事务集成测试 |
 | 样式 | 原生 CSS + CSS 变量 | 设计令牌位于 `src/styles/global.css` |
-| 启动辅助（可选） | Node.js 22 + VBScript / 批处理 | 仅 Windows 静默启动与本地静态服务，不参与业务 |
+| 启动辅助（可选） | Node.js ≥ 20 + VBScript / 批处理 | 仅 Windows 静默启动与本地静态服务，不参与业务 |
 
 > 系统是**纯前端单页应用，没有后端与远程数据库**：所有计算、校验、存储都在浏览器内完成，构建产物为静态文件，可离线运行。除 TypeScript 外，仅有少量 JavaScript（`scripts/qc-server.mjs` 本地服务）、CSS 样式以及 Windows 启动脚本。
 
@@ -309,5 +318,9 @@ npm run build    # tsc --noEmit + vite build，无类型与构建错误
 
 **为什么叫 QC？**
 项目最初作为「轻量进销存 + 简易财务」课程设计启动，QC 为最终定名；代码内部存储键与目录沿用早期命名以保持兼容。
+
+## 许可
+
+本项目基于 [MIT License](LICENSE) 开源，可自由使用、修改与分发（请保留版权声明）。欢迎提交 Issue 交流。
 
 
