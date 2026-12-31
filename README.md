@@ -109,8 +109,8 @@
 ### 本地运行
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/Q4C-q4c/ERP-QC--.git
+cd ERP-QC--
 
 npm install        # 首次安装依赖（只需一次）
 npm run dev        # 开发模式，浏览器打开 http://localhost:5173
